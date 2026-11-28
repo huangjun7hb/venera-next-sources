@@ -17,8 +17,8 @@
     "name": "包子漫画",
     "key": "baozi",
     "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js",
-    "version": "1.1.8",
-    "description": "维护版：修复长章节分页并提供多域名/图片线路。"
+    "version": "1.2.1",
+    "description": "维护版 1.2.1：详情作者字段空值兼容，保留多域名与章节分页；实际加载效果需客户端验证。"
   },
   {
     "name": "Picacg",
