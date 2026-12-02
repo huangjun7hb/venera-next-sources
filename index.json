@@ -3,8 +3,8 @@
     "name": "拷贝漫画",
     "key": "copy_manga",
     "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/copy_manga.js",
-    "version": "1.6.6",
-    "description": "维护版 1.6.6；针对接口兼容与 210 错误改进。210 也可能是服务器主动限制，升级后仍需实机验证。"
+    "version": "1.7.2",
+    "description": "上游脚本现为1.7.2；旧版本已在用户设备验证过，升级后的实际阅读仍需验收。"
   },
   {
     "name": "Komiic",
@@ -17,8 +17,8 @@
     "name": "包子漫画",
     "key": "baozi",
     "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js",
-    "version": "1.2.1",
-    "description": "维护版 1.2.1：详情作者字段空值兼容，保留多域名与章节分页；实际加载效果需客户端验证。"
+    "version": "1.2.2",
+    "description": "上游脚本现为1.2.2；若发生403，先检查源设置中的主域名（曾通过webmota.com恢复）。"
   },
   {
     "name": "Picacg",
@@ -37,7 +37,7 @@
     "key": "wnacg",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/wnacg.js",
     "version": "1.0.6",
-    "description": "紳士漫畫漫畫源, 不能使用時請嘗試更換URL"
+    "description": "上游近期报告部分章节折叠与登录拼图验证问题；源脚本可加载，但相关功能需要实机确认。"
   },
   {
     "name": "ehentai",
@@ -48,9 +48,9 @@
   {
     "name": "禁漫天堂",
     "key": "jm",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/jm.js",
-    "version": "1.4.0",
-    "description": "禁漫天堂漫畫源, 不能使用時請嘗試切換分流"
+    "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/main/recode-jm.js",
+    "version": "1.9.4",
+    "description": "切换至仍在维护的Venera-Next JM版1.9.4：新API线路/图片分流。保留jm收藏标识；部分章节若返回空图片仍需等待应用修复或站点恢复。"
   },
   {
     "name": "MangaDex",
@@ -63,7 +63,8 @@
     "name": "爱看漫",
     "key": "ikmmh",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/ikmmh.js",
-    "version": "1.0.6"
+    "version": "1.0.6",
+    "description": "历史日志曾出现403“当前区域禁止访问”；这属于站点/网络访问限制，脚本版本正常不等于可用。"
   },
   {
     "name": "少年ジャンプ＋",
@@ -114,25 +115,29 @@
     "name": "Lanraragi",
     "key": "lanraragi",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/lanraragi.js",
-    "version": "1.2.0"
+    "version": "1.2.0",
+    "description": "需自行部署Lanraragi并完成服务器配置；通用GitHub脚本可读取不代表远程实例可连接。"
   },
   {
     "name": "Komga",
     "key": "komga",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/komga.js",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "description": "需连接自己的Komga服务器并填写登录配置；无本地服务器时不可用属预期，不代表公共漫画站点失效。"
   },
   {
     "name": "カドコミ",
     "key": "comic_walker",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/comic_walker.js",
-    "version": "1.0.1"
+    "version": "1.0.1",
+    "description": "历史日志曾出现400 User-Agent格式错误；当前上游未见版本变更，仍需客户端专项测试。"
   },
   {
     "name": "漫画1234",
     "key": "mh1234",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/mh1234.js",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "description": "⚠️ 上游Issue #307报告站点已关闭。保留key和条目以兼容既有收藏，不保证可访问。"
   },
   {
     "name": "CCC追漫台",
@@ -186,7 +191,8 @@
     "name": "Kavita",
     "key": "kavita",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/kavita.js",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "description": "需自行部署Kavita并完成服务器连接；部分客户端有兼容性反馈，需按服务器具体环境测试。"
   },
   {
     "name": "嗨皮漫画",
@@ -220,8 +226,8 @@
     "name": "鸟鸟韩漫",
     "key": "private_nnhanman",
     "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/main/sources/private/nnhanman.js",
-    "version": "1.0.5",
-    "description": "韩漫补充源；支持多个备用域名自动切换。"
+    "version": "1.0.8",
+    "description": "上游脚本现为1.0.8；站点访问和章节图片仍需客户端验证。"
   },
   {
     "name": "动漫啦",
