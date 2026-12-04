@@ -48,9 +48,9 @@
   {
     "name": "禁漫天堂",
     "key": "jm",
-    "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/main/recode-jm.js",
-    "version": "1.9.4",
-    "description": "切换至仍在维护的Venera-Next JM版1.9.4：新API线路/图片分流。保留jm收藏标识；部分章节若返回空图片仍需等待应用修复或站点恢复。"
+    "url": "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/jm.js",
+    "version": "1.9.5",
+    "description": "本仓库兼容补丁（基于上游1.9.4）：章节空列表/ID校验、HTTP 5xx有限重试；保留jm标识。客户端零页黑屏请升级Venera Next 1.19.0；实际阅读需设备验证。"
   },
   {
     "name": "MangaDex",
