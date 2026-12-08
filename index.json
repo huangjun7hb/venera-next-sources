@@ -121,9 +121,9 @@
   {
     "name": "Komga",
     "key": "komga",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/komga.js",
-    "version": "1.0.0",
-    "description": "需连接自己的Komga服务器并填写登录配置；无本地服务器时不可用属预期，不代表公共漫画站点失效。"
+    "url": "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/komga.js",
+    "version": "1.0.1",
+    "description": "修复未声明的默认账号设置导致的启动异常；未登录时跳过启动网络刷新，已登录认证方式保留。"
   },
   {
     "name": "カドコミ",
