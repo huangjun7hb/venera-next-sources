@@ -2,7 +2,7 @@
 class CoverDiagnostic extends ComicSource {
   name = "封面加载诊断";
   key = "cover_diagnostic";
-  version = "1.0.0";
+  version = "1.0.1";
   minAppVersion = "1.19.0";
   url = "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/cover_diagnostic.js";
 
@@ -21,6 +21,18 @@ class CoverDiagnostic extends ComicSource {
       })) };
     }
   }];
+
+  search = {
+    load: async (keyword, options, page) => {
+      console.log("[CoverDiagnostic] search returned " + Date.now());
+      return {
+        comics: (page || 1) === 1 && String(keyword).trim() === '封面诊断' ? this.samples.map(sample => new Comic({
+          ...sample, subTitle: "本地固定数据", tags: [], description: "仅测试官方应用图标加载"
+        })) : [],
+        maxPage: 1
+      };
+    }
+  };
 
   comic = {
     loadInfo: async (id) => {
