@@ -303,7 +303,7 @@
     "name": "封面加载诊断（临时）",
     "key": "cover_diagnostic",
     "url": "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/cover_diagnostic.js",
-    "version": "1.0.0",
-    "description": "可选诊断工具：固定列表与详情，无漫画站请求；使用官方图标测试客户端封面下载。无需登录，无启动任务。"
+    "version": "1.0.1",
+    "description": "可选诊断工具：探索或单源搜索「封面诊断」；固定列表和详情，不请求漫画站，不需要登录，无启动任务。"
   }
 ]
