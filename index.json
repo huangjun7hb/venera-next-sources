@@ -298,5 +298,12 @@
     "url": "https://cdn.jsdelivr.net/gh/kuiti/manga-source-index@main/05-venera-sources/sources/qq_comic_official.js",
     "version": "2.0.0",
     "description": "正版腾讯动漫公开可读内容，不绕过付费/权限。"
+  },
+  {
+    "name": "封面加载诊断（临时）",
+    "key": "cover_diagnostic",
+    "url": "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/cover_diagnostic.js",
+    "version": "1.0.0",
+    "description": "可选诊断工具：固定列表与详情，无漫画站请求；使用官方图标测试客户端封面下载。无需登录，无启动任务。"
   }
 ]
