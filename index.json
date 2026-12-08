@@ -128,9 +128,9 @@
   {
     "name": "カドコミ",
     "key": "comic_walker",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/comic_walker.js",
-    "version": "1.0.1",
-    "description": "历史日志曾出现400 User-Agent格式错误；当前上游未见版本变更，仍需客户端专项测试。"
+    "url": "https://raw.githubusercontent.com/huangjun7hb/venera-next-sources/main/sources/comic_walker.js",
+    "version": "1.0.2",
+    "description": "修复启动认证循环、版本号 undefined；延迟初始化、限制认证重试并对失败冷却。保留原 key，实际客户端验证待完成。"
   },
   {
     "name": "漫画1234",
